@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpowered-agent"
+version = "0.1.0"
+description = "Modular AI agent powered by the Model Context Protocol (MCP) and OpenAI Responses API."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "MCPowered-Agent Contributors" }
+]
+dependencies = [
+    "mcp>=1.9.0,<2.0.0",
+    "openai>=1.70.0",
+    "httpx>=0.28.0",
+    "streamlit>=1.45.0",
+    "python-dotenv>=1.0.1",
+    "pydantic>=2.10.0",
+    "jsonschema>=4.23.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.25.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+

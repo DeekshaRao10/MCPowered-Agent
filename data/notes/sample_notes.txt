@@ -1,0 +1,18 @@
+# MCPowered-Agent Project Notes
+
+## Architecture Overview
+MCPowered-Agent follows the principle: BUILD ONCE, CONNECT ANY TOOL.
+All tool communication happens through the Model Context Protocol (MCP).
+The AI agent discovers tools dynamically from connected MCP servers and routes
+LLM tool calls through the MCP manager and dynamic tool registry.
+
+## Connected MCP Servers
+1. Notes Server: search_notes, read_note, create_note
+2. GitHub Server: search_repositories, get_repository, get_user_repositories
+3. Database Server: search_records, get_all_records, add_record
+
+## Quick Reminders
+- Never bypass the MCP layer from the agent core.
+- Keep secrets in .env and never commit real API keys.
+- Use parameterized SQL queries for all SQLite operations.
+

@@ -1,0 +1,1 @@
+RAG (Retrieval-Augmented Generation) is an AI technique that enhances large language model outputs by retrieving relevant information from external knowledge sources before generating a response. It combines retrieval mechanisms with generative models to produce more accurate, up-to-date, and context-aware answers.
